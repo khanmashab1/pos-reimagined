@@ -21,7 +21,6 @@ dist-ssr
 .dev.vars
 
 # Editor directories and files
-.vscode/*
 !.vscode/extensions.json
 .idea
 .DS_Store
@@ -42,3 +41,4 @@ node_modules/
 .wrangler/
 dist/
 nul
+config.bat
